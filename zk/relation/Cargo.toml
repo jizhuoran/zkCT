@@ -1,0 +1,12 @@
+[package]
+name = "zktee-relation"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+sha2 = "0.10"
+hex = "0.4"

@@ -1,0 +1,10 @@
+{
+  "schema": "zktee/policy/v1",
+  "family": "dense-gqa-swiglu-decoder",
+  "input_tokens": 8,
+  "min_decoder_layers": 2,
+  "min_logical_macs": 48000,
+  "min_referenced_weight_bytes": 26000,
+  "max_tensor_arena_bytes": 16384,
+  "reject_dead_code": true
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zktee"
+version = "0.1.0"
+description = "Restricted Python model IR with bound local analysis and execution"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "cryptography>=43,<47"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+bench = ["psutil>=5.9", "matplotlib>=3.7"]
+
+[project.scripts]
+zktee = "zktee.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["zktee*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

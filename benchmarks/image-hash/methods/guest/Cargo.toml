@@ -1,0 +1,13 @@
+[package]
+name = "zktee-stream-sha256"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+risc0-zkvm = { version = "=3.1.0", default-features = false, features = ["std"] }
+
+[profile.release]
+lto = "thin"
+overflow-checks = true

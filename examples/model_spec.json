@@ -1,0 +1,13 @@
+{
+  "config": {"num_layers": 2, "num_heads": 4, "num_kv_heads": 2},
+  "input_length": 8,
+  "weights": {
+    "embedding": [64, 16],
+    "final_norm": [16],
+    "layers": [
+      {"attn_norm": [16], "q": [16, 16], "k": [16, 8], "v": [16, 8], "o": [16, 16], "mlp_norm": [16], "gate": [16, 32], "up": [16, 32], "down": [32, 16]},
+      {"attn_norm": [16], "q": [16, 16], "k": [16, 8], "v": [16, 8], "o": [16, 16], "mlp_norm": [16], "gate": [16, 32], "up": [16, 32], "down": [32, 16]}
+    ],
+    "lm_head": [16, 64]
+  }
+}
